@@ -1,0 +1,5 @@
+{
+  "name": "claude-christmas-mod",
+  "owner": { "name": "taehee33" },
+  "plugins": [{ "name": "island-night", "source": "./" }]
+}
