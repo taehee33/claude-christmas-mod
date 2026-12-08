@@ -39,3 +39,7 @@ claude plugin install christmas-night --marketplace taehee33/claude-christmas-mo
 
 - 배경, 카드 스타일, 다크 모드 같은 모습은 데스크톱 앱과 모바일 앱에서만 보여요. 터미널에서는 입력창 위 사용량 줄만 보여요.
 - 사용량 값은 구독 계정에서만 나와요. 세션의 첫 응답을 받은 뒤부터 표시돼요.
+
+## 라이선스
+
+MIT — [LICENSE](LICENSE)
