@@ -1,5 +1,13 @@
 {
-  "name": "claude-christmas-mod",
-  "owner": { "name": "taehee33" },
-  "plugins": [{ "name": "island-night", "source": "./" }]
+  "name": "christmas-night",
+  "owner": {
+    "name": "taehee33"
+  },
+  "plugins": [
+    {
+      "name": "christmas-night",
+      "source": "./"
+    }
+  ],
+  "description": "눈 내리는 크리스마스 밤 Claude Code mod"
 }

@@ -39,7 +39,7 @@ test('the band reads the official rate limits', async ($, on) => {
   await $.session.start({ cwd: '/', surface: 'desktop', isInteractive: true })
 
   const ui = await $.ui.mount({
-    plugin: 'island-night',
+    plugin: 'christmas-night',
     component: 'AbovePrompt',
     requestId: 'band',
     surface: 'desktop',

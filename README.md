@@ -1,4 +1,4 @@
-# island-night — 눈 내리는 크리스마스 밤 (Claude Code mod)
+# christmas-night — 눈 내리는 크리스마스 밤 (Claude Code mod)
 
 Claude Code 데스크톱 앱의 배경과 입력창 위 한 줄을 바꾸는 mod예요.
 
@@ -18,13 +18,13 @@ Claude Code 데스크톱 앱의 배경과 입력창 위 한 줄을 바꾸는 mod
 터미널에서 Claude Code를 실행한 뒤 프롬프트에 입력해요.
 
 ```
-/plugin install island-night --marketplace taehee33/claude-christmas-mod
+/plugin install christmas-night --marketplace taehee33/claude-christmas-mod
 ```
 
 셸에서 설치할 수도 있어요.
 
 ```bash
-claude plugin install island-night --marketplace taehee33/claude-christmas-mod
+claude plugin install christmas-night --marketplace taehee33/claude-christmas-mod
 ```
 
 데스크톱 앱에서는 `/plugin` 명령이 동작하지 않아요. 대신 이렇게 설치해요.

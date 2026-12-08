@@ -1,5 +1,5 @@
 {
-  "name": "island-night",
+  "name": "christmas-night",
   "version": "0.1.0",
   "description": "눈 내리는 크리스마스 밤 배경: 5시간 사용량만큼 트리 불이 꺼지고 대화 카드 위에 눈이 쌓이며, 입력창 위에 5시간·주간 사용량을 한 줄로 보여 주는 Claude Code 데스크톱 mod",
   "types": "./types/index.d.ts"

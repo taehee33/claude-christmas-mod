@@ -7,11 +7,11 @@ import { SIDE, W, snowCap } from './snowcap'
 
 // Only Claude Code's own rate-limit readings (`$.session.usage()` and
 // `session.measure`) are kept here; nothing is estimated.
-const limits = atom({ plugin: 'island-night', key: 'limits' } as const, [], { shape: 'limits-1' })
-const now = atom({ plugin: 'island-night', key: 'now' } as const, 0)
+const limits = atom({ plugin: 'christmas-night', key: 'limits' } as const, [], { shape: 'limits-1' })
+const now = atom({ plugin: 'christmas-night', key: 'now' } as const, 0)
 // The snow on the cards, in whole percent of the 5-hour window: it piles up as
 // that window is used and is gone again when it resets.
-const level = atom({ plugin: 'island-night', key: 'level' } as const, 0)
+const level = atom({ plugin: 'christmas-night', key: 'level' } as const, 0)
 
 export const levelOf = (fiveHour: number | undefined) => Math.round(Math.min(100, Math.max(0, fiveHour ?? 0)))
 
@@ -144,7 +144,7 @@ const snowCard = (body: `#${string}`, step: number, seed: number): ThemeMessageR
 }
 
 const LOOK: ThemeSetArgs = {
-  backdrop: { scene: 'island-night', glass: { blur: 6, opacity: 0.3 } },
+  backdrop: { scene: 'christmas-night', glass: { blur: 6, opacity: 0.3 } },
   overrideColorScheme: 'dark',
 }
 
@@ -168,16 +168,16 @@ const applyLook = async ($: EngineInterface, step: number) => {
       },
     })
   } catch (error) {
-    $.ui.log(`island-night: snow caps refused, plain cards instead: ${String(error)}`)
+    $.ui.log(`christmas-night: snow caps refused, plain cards instead: ${String(error)}`)
     try {
       set = await $.theme.set({ ...LOOK, style: PLAIN })
     } catch (again) {
-      $.ui.log(`island-night: ${String(again)}`)
+      $.ui.log(`christmas-night: ${String(again)}`)
       set = await $.theme.set(LOOK)
     }
   }
   if (!set.isDrawn) {
-    $.ui.log(`island-night: ${set.reason}`)
+    $.ui.log(`christmas-night: ${set.reason}`)
   }
 }
 
@@ -216,7 +216,7 @@ export const register: Register = on => {
   })
 
   on('ui.render', { component: 'Backdrop' }, async ($, e, next) => {
-    if ((e.surface !== 'desktop' && e.surface !== 'mobile') || e.props.scene !== 'island-night') {
+    if ((e.surface !== 'desktop' && e.surface !== 'mobile') || e.props.scene !== 'christmas-night') {
       return next(e)
     }
     const { Svg } = $.ui.resolve(e)
